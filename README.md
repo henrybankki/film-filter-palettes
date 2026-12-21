@@ -1,8 +1,8 @@
-# FilmiFiltterit — 100 oikean filmin värit Samsungille
+# FilmiFiltterit — 125 oikean filmin värit Samsungille
 
-Verkkosivu, jossa on **100 oikean valokuvafilmin** väripalettia Samsungin gallerian **Luo filtteri** -toimintoa varten — mm. Kodak Gold 200, Portra 160/400/800, Ektar 100, Kodachrome 64, Fujifilm Superia X-Tra 400, Velvia 50, Provia 100F, Pro 400H, CineStill 800T, LomoChrome Purple, Kodak Tri-X 400 ja Ilford HP5 Plus.
+Verkkosivu, jossa on **125 oikean valokuvafilmin** väripalettia Samsungin gallerian **Luo filtteri** -toimintoa varten — mm. Kodak Gold 200, Portra 160/400/800, Ektar 100, Kodachrome 64, Fujifilm Superia X-Tra 400, Velvia 50, Provia 100F, Pro 400H, CineStill 800T, LomoChrome Purple, Kodak Tri-X 400, Ilford HP5 Plus ja Harman Phoenix 200.
 
-Kategoriat: värinegatiivi (34), diafilmi (15), mustavalko (22), elokuvafilmi (10), erikoisfilmi (16) ja instant (3).
+Kategoriat: värinegatiivi (38), diafilmi (16), mustavalko (36), elokuvafilmi (11), erikoisfilmi (19) ja instant (5).
 
 ## Käyttö
 
