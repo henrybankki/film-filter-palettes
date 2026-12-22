@@ -1,13 +1,14 @@
-# FilmiFiltterit — 125 oikean filmin värit Samsungille
+# Film Palettes — 3,434 free palettes (Samsung only)
 
-Verkkosivu, jossa on **125 oikean valokuvafilmin** väripalettia Samsungin gallerian **Luo filtteri** -toimintoa varten — mm. Kodak Gold 200, Portra 160/400/800, Ektar 100, Kodachrome 64, Fujifilm Superia X-Tra 400, Velvia 50, Provia 100F, Pro 400H, CineStill 800T, LomoChrome Purple, Kodak Tri-X 400, Ilford HP5 Plus ja Harman Phoenix 200.
+Free colour palettes for Samsung Galaxy **Create filter / My Filters**
+(One UI 2.0 or newer on many models, incl. Galaxy S20 Ultra and A32).
 
-Kategoriat: värinegatiivi (38), diafilmi (16), mustavalko (36), elokuvafilmi (11), erikoisfilmi (19) ja instant (5).
+202 base looks × 17 variants = **3,434 palettes**: film stocks plus
+cinematic, vintage, nature, seasons, city & neon, portrait, mood,
+artistic, duotone, pastel, food & travel and monochrome.
 
-## Käyttö
+Open `index.html`, search or pick a category, download a palette as a
+1200×1200 PNG, then in Camera → Photo → Effects/Filters → **+** →
+Create filter, choose the downloaded palette from Gallery.
 
-1. Avaa `index.html` selaimessa (tai julkaise repo GitHub Pagesilla).
-2. Hae filmi nimellä tai selaa kategorioita, valitse paletti ja paina **Lataa PNG** — kuva on 1200 × 1200 px, filmirakeella ja kevyellä vinjetillä. Paletti kulkee filmin varjosävyistä huippuvaloihin.
-3. Siirrä kuva puhelimeen, avaa Samsungin galleriassa muokattava kuva, siirry suodattimiin ja valitse **Luo filtteri** sekä ladattu palettikuva.
-
-Paletit ovat tulkintoja kunkin filmin tyypillisistä väreistä, eivät valmistajien virallisia profiileja. Koko sivusto on yksi `index.html`-tiedosto ilman riippuvuuksia.
+Live: https://henrybankki.github.io/film-filter-palettes/
